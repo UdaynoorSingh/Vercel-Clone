@@ -1,0 +1,23 @@
+{
+  "name": "vercel-deploy-service",
+  "version": "1.0.0",
+  "description": "Deploy worker service for building projects from the Redis build queue",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc && node dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "aws-sdk": "^2.1693.0",
+    "dotenv": "^18.0.10",
+    "redis": "^4.7.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "typescript": "^5.9.3"
+  }
+}
